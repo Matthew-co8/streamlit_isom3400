@@ -3,6 +3,7 @@ import streamlit as st
 
 st.title("Bank Stocks of the Philippines")
 st.header("Their prices")
+st.markdown("This is their prices, you can sort it yourself")
 
 stock_data = pd.DataFrame({"Stock Name" : ["BPI", "BDO", "MBT"],
                           "Prices" : [96, 124, 62]})
