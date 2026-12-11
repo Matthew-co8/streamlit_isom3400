@@ -1,4 +1,5 @@
 import pandas as pd
+import streamlit as st
 
 st.title("Bank Stocks of the Philippines")
 st.header("Their prices")
