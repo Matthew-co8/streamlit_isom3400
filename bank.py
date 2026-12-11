@@ -9,8 +9,7 @@ st.dataframe(data=stock_data)
 sector = st.sidebar.selectbox(label="Which sector do you like to check?", options = 
                               ["Banks", "Electricity","Land", "Water"])
 
-threshold = st.slider(label = "Minimum Stock Price", 
-                      min_value = 0, max_value = 2,000, value = 50 )
+threshold = st.slider(label = "Minimum Stock Price", min_value = 0, max_value = 2000, value = 50 )
 
 filtered = stock_data[stock_data["Prices"] >= threshold]
 st.dataframe(data = filtered)
